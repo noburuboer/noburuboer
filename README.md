@@ -4,7 +4,7 @@
 
 <p align="center">Fluxer: <b>noburu#5904</b></p>
 
-<p align="center"><img src="assets/milestone-10000.png" alt="Thank you for 10,000 downloads" width="75%"></p>
+<p align="center"><img src="assets/milestone-15000.png" alt="Thank you for 15,000 downloads" width="75%"></p>
 
 <p align="center"><sub>Thank you to everyone who downloaded the mods, starred them and told others.</sub></p>
 
